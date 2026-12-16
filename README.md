@@ -6,19 +6,15 @@ Student at Daegu Software Meister High School, Korea.
 
 **Interested in** product planning · frontend · AI agent tooling · UI design
 
-## Selected work
+## Featured projects
 
-| Project | What it is |
-| --- | --- |
-| [why-log](https://github.com/gunU01/why-log) | Keeps the decisions and reasons from your Claude Code sessions, locally, after you approve them |
-| [design-reference-studio](https://github.com/gunU01/design-reference-studio) | Codex skill for researching poster and UI/UX references and drafting from them |
-| [vibe-design-playbook](https://github.com/gunU01/vibe-design-playbook) | 30 prompts for polishing AI-built UIs |
-| [pixel-room](https://github.com/gunU01/pixel-room) | Local YouTube player that pixelates video in real time |
-
-## Product work
-
-- **Eolma**: group settlement service. Team lead, PM and frontend
-- **Haemi**: reminiscence care that connects families through memories. Planning lead and frontend, competition entry
+| Project | What it is | My role |
+| --- | --- | --- |
+| **Eolma** | Group settlement service | Team lead, PM, frontend |
+| **Haemi** | Reminiscence care that connects families through memories | Planning lead, frontend |
+| **Oneul Hanip** | Five-minute daily promotion helper for small restaurant owners | Personal planning project |
+| [why-log](https://github.com/gunU01/why-log) | Keeps decisions and reasons from Claude Code sessions, locally | Personal project |
+| [design-reference-studio](https://github.com/gunU01/design-reference-studio) | Codex skill for poster and UI/UX reference research and drafts | Personal project |
 
 Case studies are on my [portfolio](https://gunu01.vercel.app) (Korean).
 
