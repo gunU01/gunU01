@@ -13,7 +13,6 @@ Student at Daegu Software Meister High School, Korea.
 | **howmuch** | Group settlement service | Team lead, PM, frontend |
 | **Haemi** | Reminiscence care that connects families through memories | Planning lead, frontend |
 | **Brain** | Personal knowledge base that turns notes and requests into decisions and to-dos (private) | Personal project |
-| [why-log](https://github.com/gunU01/why-log) | Keeps decisions and reasons from Claude Code sessions, locally | Personal project |
 | [design-reference-studio](https://github.com/gunU01/design-reference-studio) | Codex skill for poster and UI/UX reference research and drafts | Personal project |
 
 Case studies are on my [portfolio](https://gunu01.vercel.app) (Korean).
