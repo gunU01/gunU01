@@ -12,7 +12,6 @@ Student at Daegu Software Meister High School, Korea.
 | --- | --- | --- |
 | **Eolma** | Group settlement service | Team lead, PM, frontend |
 | **Haemi** | Reminiscence care that connects families through memories | Planning lead, frontend |
-| **Oneul Hanip** | Five-minute daily promotion helper for small restaurant owners | Personal planning project |
 | [why-log](https://github.com/gunU01/why-log) | Keeps decisions and reasons from Claude Code sessions, locally | Personal project |
 | [design-reference-studio](https://github.com/gunU01/design-reference-studio) | Codex skill for poster and UI/UX reference research and drafts | Personal project |
 
