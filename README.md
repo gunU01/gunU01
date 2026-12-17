@@ -1,4 +1,4 @@
-# Hi, I'm Moon Chaewon
+# Hi, I'm Chaewon Moon
 
 I started as a frontend developer and now work mostly as a PM. I like deciding what to build, with evidence, and writing specs a developer can act on without asking again.
 
